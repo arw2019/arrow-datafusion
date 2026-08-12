@@ -264,4 +264,4 @@ debug = true
 strip = false
 
 [patch.crates-io]
-sqlparser = { git = "https://github.com/wi11dey/sqlparser-rs", branch = "0.59.0/arroyo" }
+sqlparser = { git = "https://github.com/arw2019/datafusion-sqlparser-rs", branch = "0.59.0/arroyo-new" }
